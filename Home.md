@@ -26,5 +26,5 @@ Documentation:
 
 Take a look at example/ folder.
 For web documentation, refer to:
-* [Cpp API documentation](http://eti-p-doray.github.io/FeCl/Cpp/html)
-* [Matlab API documentation](http://eti-p-doray.github.io/FeCl/Matlab/html)
+* [Cpp API documentation](http://eti-p-doray.github.io/FeCl/Cpp/html/index.html)
+* [Matlab API documentation](http://eti-p-doray.github.io/FeCl/Matlab/html/index.html)
