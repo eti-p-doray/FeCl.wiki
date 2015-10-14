@@ -3,3 +3,9 @@ Currently, the toolbox is built for the following architectures<br/>
 * win64 
 * maci64 
 * glnxa64 
+
+You can build the source files as a library with cmake.
+For an out-of-place build, run the following from the project directory<br/>
+`mkdir build; cd build` <br/>
+`cmake ..` <br/>
+`make install` <br/>
