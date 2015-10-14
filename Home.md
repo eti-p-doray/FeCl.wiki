@@ -20,3 +20,11 @@ A common interface is offered by every fec codes which makes the API more flexib
 The library makes easier the simulation of HARQ with joint encoding.
 The implementation is optimized to process large amount of data. It profits from data alignement and parallelism.
 
+=================
+
+Documentation:
+
+Take a look at example/ folder.
+For web documentation, refer to:
+* [Cpp API documentation](http://eti-p-doray.github.io/FeCl/Cpp/html)
+* [Matlab API documentation](http://eti-p-doray.github.io/FeCl/Matlab/html)
