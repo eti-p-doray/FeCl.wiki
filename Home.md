@@ -6,7 +6,7 @@ It can be used from C++ and Matlab.
 
 =================
 
-Features:
+# Features:
 
 Implemented fec Codecs are<br/>
 * Convolutional
@@ -22,9 +22,15 @@ The implementation is optimized to process large amount of data. It profits from
 
 =================
 
-Documentation:
+# Documentation:
 
-Take a look at example/ folder.
+Take a look at the [example folder](https://github.com/eti-p-doray/FeCl/tree/master/example).
 For web documentation, refer to:
 * [Cpp API documentation](http://eti-p-doray.github.io/FeCl/Cpp/html/index.html)
 * [Matlab API documentation](http://eti-p-doray.github.io/FeCl/Matlab/html/index.html)
+
+=================
+
+# Installation:
+
+See [installation](https://github.com/eti-p-doray/FeCl/wiki/Installation)
