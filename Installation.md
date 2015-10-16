@@ -1,4 +1,4 @@
-To install the Matlab API from pre-compiled binaries, download from [releases](https://github.com/eti-p-doray/FeCl/releases), which include the library (in a folder named +fec) and examples. For Matlab to recognize the library, you should either move the +fec folder anywhere you want and add it to your Matlab path (see [Change Folders on the Search Path](http://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)), or move it to one of your Matlab directory (usually home/Matlab). <br/>
+To install the Matlab API from pre-compiled binaries, download from [releases](https://github.com/eti-p-doray/FeCl/releases), which include the library (in a folder named +fec) and examples. For Matlab to recognize the library, you should either move the +fec folder anywhere you want and add it to your Matlab path (see [Change Folders on the Search Path](http://www.mathworks.com/help/matlab/matlab_env/add-remove-or-reorder-folders-on-the-search-path.html)), or move it to one of your Matlab directories (usually home/Matlab). <br/>
 The toolbox is built for the following architectures<br/>
 * win64 
 * maci64 
