@@ -6,7 +6,7 @@ The toolbox is built for the following architectures<br/>
 * glnxa64 
 
 ## Matlab compilation
-If the toolbox is not built for your architecture or you encounter problems with the binaries, you may try to build the project yourself. You first need a [Matlab compatible compiler](http://www.mathworks.com/support/compilers/R2015b/index.html). Download the most recent source code [release](https://github.com/eti-p-doray/FeCl/releases) and move the project anywhere you want. From Matlab command window, browse to the project folder, enter it and run<br/>
+If the toolbox is not built for your architecture or you encounter problems with the binaries, you may try to build the project yourself. You first need a [Matlab compatible compiler](http://www.mathworks.com/support/compilers/R2015b/index.html). Download the most recent source code [release](https://github.com/eti-p-doray/FeCl/releases) and move the project anywhere you want. From Matlab, browse to the project and run the following in the command window <br/>
 `run setup/install.m`<br/>
 
 ## Cpp compilation
