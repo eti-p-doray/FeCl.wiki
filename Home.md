@@ -12,9 +12,6 @@ Implemented fec Codecs are<br/>
 * Convolutional
 * Punctured Convolutional
 * Turbo (generalized to n code constituents)
-* Punctured Turbo
-* Ldpc
-* Punctured Ldpc
 
 A common interface is offered by every fec codes which makes the API more flexible and easier to use.
 The library makes easier the simulation of HARQ with joint encoding.
